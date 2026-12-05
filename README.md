@@ -1,4 +1,4 @@
-## Zach Schwentor
+## Zachary Schwentor (but I go by Zach)
 <sub>Software engineer · ACR @ DatTrack · Bremen, Germany</sub>
 
 I'm a 22-year-old software engineer at **DatTrack**, working on automatic content recognition (ACR) for video and audio.
