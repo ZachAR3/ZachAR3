@@ -1,10 +1,37 @@
-<h1>About Me</h1>
-I am a 21 year old programmer living in Germany to pursue further education in software development through JetBrains and Constructor University. I started with GameMaker when I was quite young before learning Python and a maker class and then furthering my understanding through a university course along with a foundational grasp of C/C++. My favourite languages are C# and Kotlin and my tools of choice are the JetBrains suite and Godot for game / software development currently. I have experience in Blender for modeling, rendering, rigging and animating + some basic physical art knowledge.
+## Zach Schwentor
+<sub>Software engineer · ACR @ DatTrack · Bremen, Germany</sub>
 
-<h1>Languages and Tools</h1>
+I'm a 22-year-old software engineer at **DatTrack**, working on automatic content recognition (ACR) for video and audio.
 
-<img height="100px" style="padding-right:50px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png"/><img height="100px" style="padding-right:50px;" src="https://cdn.worldvectorlogo.com/logos/c--4.svg"/><img height="100px" style="padding-right:25px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Godot_icon.svg/2048px-Godot_icon.svg.png"/><img height="100px" style="padding-right:50px;" src="https://www.svgrepo.com/show/373617/gamemaker.svg"/>
+I'm wrapping up my **B.Sc. in Software, Data & Technology** at Constructor University in Bremen, a program built with JetBrains.
 
-<h1>Statistics<h/h1>
-  <p>&nbsp;<img align="left" src="https://github-readme-stats.vercel.app/api?username=zachar3&show_icons=true&locale=en" alt="zachar3" /></p>
-  <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img align="center" src="https://github-profile-trophy.vercel.app/?username=zachar3" alt="zachar3" /></a> </p>
+I've moved around a lot: Alaska, Hawaii, Colorado, Texas, California (in an RV), Mexico, a sailboat in the Virgin Islands, India, and now Germany. Mostly it's made me comfortable being the new person, whether that's in a new country or a new codebase.
+
+I started out making games in GameMaker as a kid and never really stopped tinkering. These days that means:
+
+- **C# and C++** for most things, with Python when I need it done fast
+- **Godot** for games and tools, plus the odd plugin for it
+- **Embedded stuff**, like getting an STM32 to talk to an Xbox 360 RF module
+- **Linux**, and writing the tools I wish already existed for my own hardware
+- **Blender** for modeling, rigging and animation when I want a break from code
+
+I've also been a TA for *Programming in C & C++*, and back in high school I taught robotics to a class that built a maze-solving robot for Micromouse.
+
+### Tools I reach for
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,cpp,c,py,kotlin,godot,blender,linux,git,idea&theme=dark" alt="C#, C++, C, Python, Kotlin, Godot, Blender, Linux, Git, JetBrains" />
+</p>
+
+### Stats
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZachAR3&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZachAR3&theme=github" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZachAR3&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZachAR3&theme=github" alt="Top languages by commit" />
+  </picture>
+</p>
